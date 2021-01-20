@@ -1,3 +1,3 @@
 User instructions can be found on
-/Swagger/index.html
+`/Swagger/index.html`
 after staring the solution.
